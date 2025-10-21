@@ -1,0 +1,145 @@
+
+.wagon{
+    
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(41, 6, 108);
+
+}
+
+
+.ego{border: 15px;
+    border-radius: 15%;
+    border-color: blue;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    margin: 15px;
+    color: white;
+    border-style: dashed;
+    margin-top: 30px; 
+    margin-left: px;
+
+}
+h1{
+    text-align: center;
+    font-size: 4rem;
+}
+div{
+    display: inline-block;
+    width: 40%;
+}
+
+
+img{
+    float: left;
+}
+.hotel{
+    float: right;
+    margin: 20px;
+}
+.pawa{
+    color: blue;
+}
+.speed{
+    align-content: center;
+    margin-left: 370px;
+    margin-bottom: 30px;
+    background-color:rgb(20, 106, 139);
+    
+
+
+
+    
+
+}
+#koctale{
+    margin: 20px;
+
+}
+.work{
+    margin: 20px;
+
+}
+
+.A{
+display: inline-block;
+margin: 20px;
+background-image: url("images.html/FB_IMG_17271732892516370.jpg");
+height: 70px;
+width: 70px;
+margin-right: 85px;}
+.B{
+display: inline-block;
+background-image: url(images.html/FB_IMG_17272631745222371.jpg);
+height: 70px;
+width: 70px;
+margin-right: 85px;
+
+
+}
+.C{
+display: inline-block;
+background-image: url(images.html/FB_IMG_17272632075005862.jpg);
+height: 70px;
+width: 70px;
+margin-right: 85px;
+}
+.D{
+display: inline-block;
+background-image: url(images.html/FB_IMG_17272636604021715.jpg);
+height: 70px;
+width: 70px;
+margin-right: 85px;
+}
+.E{
+display: inline;
+background-image: url(images.html/FB_IMG_17272636967544198.jpg);
+height: 70px;
+width: 70px;
+margin-right: 85px;
+}
+.F{
+
+display: inline-block;
+background-image: url(images.html/FB_IMG_17272646795386072.jpg);
+height: 70px;
+width: 70px;
+margin-right:85px ;
+}
+.G{
+display: inline-block;
+background-image: url(images.html/FB_IMG_17272891975361121.jpg);
+height: 70px;
+width: 70px;
+margin-right: 85px;
+}
+footer{
+    float: clear;
+    text-align: center;
+    margin-top: 30px;
+    color: purple;
+}
+body{
+    background-image: url(images.html/FB_IMG_17272646795386072.jpg);
+}
+.slice{
+   box-shadow: rgb(239, 159, 11);
+   opacity: 1;
+}
+footer{
+    color: rgb(221, 12, 12);
+}
+.crack{
+    color: aqua;
+}
+@media (max-width:1200px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+}
